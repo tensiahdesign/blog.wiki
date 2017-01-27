@@ -1,0 +1,64 @@
+Les outils d’analyse éditoriale
+
+Aujourd’hui, la plupart des organisations de presse travaillent encore avec une gamme de mesures classiques y compris les plus anciennes comme les pages vues et les utilisateurs uniques.
+Dans un univers de plus en plus concurrentiel pour attirer l’attention, les journalistes ont besoin d’outils plus pertinents qui leur permettront d’analyser  la navigation sur leurs articles. Choses qui est très encourageante pour nous web analystes car grâce à eux les indicateurs à mesurer continueront à évoluer.
+Si les journalistes ne font pas partie de ce processus, les outils et techniques développées dans les plateformes d’analytics risquent de continuer à s’orienter vers des priorités commerciales plutôt que des priorités éditoriales. 
+
+Les outils les plus connus tels Omniture (Adobe Analytics), ComScore DAX (Digital Analytics), et Google Analytics, sont des fournisseurs d'analyses pertinents sur les résultats des performances de vos pages web. Il y a aussi de comme nouveaux outils tels que Facebook Insight et Twitter analytics, que de nombreuses maisons de rédaction s’approprient à des fins éditoriales. Récemment :
+
+-	Chartbeat, 
+-	Parse.ly et 
+-	NewsWhip, 
+-	EzyInsights
+
+Ces outils prennent la relève pour les journalistes et web analystees dans de nombreux pays européens car ils répondent à des besoins et impératifs de l’analytique éditoriale.  Nous allons décrire brièvement trois de ses outils les plus connus spécialement développés pour une utilisation par les sites éditoriaux. Voici une brève présentation de Chartbeat, Parse.ly et NewsWhip.
+
+
+CHARTBEAT
+Chartbeat est très connu pour ses analyses en temps réel qui se concentrent sur l’analyse de l’attention du public. Son tableau de bord informe la façon dont la page d’accueil est structurée, aidant à affiner les titres et les formats des articles.
+
+Chartbeat a récemment donné la possibilité de faire des  A / B tests, ce qui a fait une différence significative pour l’ensemble du trafic, en particulier sur les sites ayant de nombreux visiteurs.
+ 
+Figure A.  Ce tableau de bord Chartbeat montre  les données de trafic en temps réel avec un taux de recirculation de 7% d’utilisateurs (c’est à dire ceux qui passent d’un certain contenu du site à un autre contenu du même site).
+
+
+
+
+
+PARSE.LY
+Parse.ly permet aussi le suivi des données en temps réel, ainsi que des données d'articles publiés pour aider à identifier les sujets publics avec le plus d’engagement. 
+Le tableau de bord permet également de mieux comprendre le comportement des utilisateurs et de découvrir le parcours qu'ils font à le travers le contenu. Cela permet de voir:
+-	d’où les lecteurs viennent, et 
+-	où ils se sont dirigés dans leur navigation,
+-	à travers quel dispositif,
+-	quand ils lisent. 
+-	
+Les outils de Parse.ly sont développés pour les équipes de rédaction, peu à l’aise avec les données d’analytique mais qui ont besoin de voir rapidement la performance de leur contenu.
+ 
+Figure B. Ce tableau de bord Parse.ly montre l’importance du trafic moyen par jour de la semaine et heure de la journée. Comme Chartbeat, ces chiffres sont agrégés mais peuvent être séparés.
+
+
+
+NEWSWHIP
+NewsWhip est plus spécialisé dans l’analyse des métriques de médias sociaux tels  les tweets, les partages et commentaires. Comme 'Spike' et '' Analytics.Spike”, NewsWipp est un tableau de bord dédié aux professionnels éditoriaux qui leur permet d’avoir une idée claire des tendances et des performances du contenu publié. C’est un outil en temps réel qui permet de se concentrer sur les réactions du public sur les médias sociaux au cours de différentes périodes.
+ 
+Figure C. NewsWhip: ce panneau prédéfini pour les éditeurs de presse, montre leurs histoires les plus populaires sur les médias sociaux au cours des 12 dernières heures (du 19 janvier 2016). 
+
+D’autres agences de presse utilisent plusieurs outils au delà des plateformes d'analyse génériques telles Omniture, Google Analytics, Facebook Insights, et Twitter Analytics. Beaucoup les complètent avec leurs propres outils d’analyse internes. Les organisations développent leurs propres tableaux de bord et les outils de mesure.
+Un exemple intéressant d'outil de mesure vient du journal allemand Die Welt, dans leur cadre d'évolution vers plus de prise de décision de la rédaction, Die Welt a développé un outil pour calculer et communiquer un «score d’article» pour tous les articles publiés. 
+
+Le système est conçu pour aider les journalistes et rédacteurs d'une manière plus simple et conviviale en regroupant des données de différents outils d'analyse, y compris Chartbeat. Il fournit un score unique de façon à ce que chaque article publié affiche un score allant de 0 à 30 points et peut être décomposé en cinq éléments constitutifs: - impressions de pages,
+-	temps passé sur l'article, 
+-	vue sur la vidéo,
+-	actions sociales, 
+-	taux de rebond. 
+-	Provenance du trafic 
+-	
+Toutes ces métriques réunies donnent un score allant de 0 à 10 points. Les différents éléments sont choisis pour refléter les priorités globales du journal Die Welt, par exemple, non seulement le trafic web élevé, mais aussi l’engagement et diverses formes de d'interactions sociales.
+Dans tous les outils décrits ci-dessus, les données peuvent être ventilées par différents segments, y compris le temps, la géolocalisation pour les mobiles, l’appareil utilisé, le navigateur, la provenance, la loyauté, et le temps d'attention..
+
+Source: http://www.parsely.com/editors/
+
+Chartbeat publishing:https://chartbeat.com/publishing/
+
+NewsWhip: https://www.newswhip.com/best-practice-guides/
